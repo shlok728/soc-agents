@@ -1,29 +1,24 @@
-# Virtual environment
-.venv/
-venv/
-
-# Python
-__pycache__/
-*.py[cod]
-.pytest_cache/
-
-# Environment variables
-.env
+# Generated reports and databases
+reports/
 
 # Datasets
-data/raw/*
-data/bronze/*
-data/silver/*
-data/gold/*
+data/raw/
+data/bronze/
+data/silver/
+data/gold/
 
 # Model artifacts
-*.h5
-*.keras
-*.pt
-*.pth
-*.pkl
-*.joblib
+artifacts/models/
+artifacts/experiments/
+artifacts/predictions/
 
-# IDE
-.vscode/
-.idea/
+# Logs
+logs/
+
+# Python environment
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Secrets
+.env
